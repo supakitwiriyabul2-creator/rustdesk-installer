@@ -1,0 +1,2 @@
+# rustdesk-installer
+rustdesk
